@@ -1,0 +1,1 @@
+Solve the optimization set cover problem with a brute-force search algorithm.
